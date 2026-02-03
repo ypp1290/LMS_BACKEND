@@ -1,0 +1,185 @@
+# ============================================
+# NODE.JS SPECIFIC
+# ============================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# ============================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ============================================
+
+# Environment variables (CRITICAL - DO NOT COMMIT!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Sensitive data files
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ============================================
+# OPERATING SYSTEM FILES
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================================
+# EDITOR/IDE FILES
+# ============================================
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs (WebStorm, IntelliJ)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+*.atomignore
+
+# ============================================
+# DATABASE & DATA FILES
+# ============================================
+
+# PostgreSQL
+*.pid
+*.postgres
+postgres_data/
+pgdata/
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# ============================================
+# LOGS
+# ============================================
+
+# Log files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================
+# COVERAGE REPORTS
+# ============================================
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output/
+
+# ============================================
+# BUILD & DEPLOYMENT
+# ============================================
+
+# Build directories
+dist/
+build/
+out/
+
+# Dependency directories
+jspm_packages/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# ============================================
+# TESTING
+# ============================================
+
+# Mocha
+test-results.xml
+
+# Jest
+jest-test-results.json
+
+# ============================================
+# UPLOADED FILES (IMPORTANT FOR YOUR PROJECT)
+# ============================================
+
+# Uploaded study materials (if storing locally)
+uploads/
+public/uploads/
+temp_uploads/
+
+# CSV files (if you store uploaded CSVs temporarily)
+temp/
+tmp/
+*.tmp
+
+# ============================================
+# SSL CERTIFICATES
+# ============================================
+
+ssl/
+certificates/
+
+# ============================================
+# PROJECT SPECIFIC
+# ============================================
+
+# Session files
+sessions/
+
+# Cache
+.cache/
+
+# Temporary email files
+emails/temp/
